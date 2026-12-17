@@ -26,6 +26,8 @@
   },
   "devDependencies": {
     "concurrently": "^8.2.0",
-    "nodemon": "^3.0.1"
+    "nodemon": "^3.0.1",
+    "@cloudflare/containers": "0.2.4",
+    "wrangler": "4.173.1"
   }
 }
